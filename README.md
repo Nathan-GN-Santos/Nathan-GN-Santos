@@ -10,6 +10,7 @@
 - [Design Profissional - README do Spotify](https://github.com/danielareses0806/README-DO-SPOTIFY) - Exercício de criação de um README profissional.
 - [Front-End para Web - Site Pessoal](https://github.com/Nathan-GN-Santos/Site-Pessoal-Portfolio) -
 - [Front-End para Web - Site Exercício](https://github.com/Nathan-GN-Santos/Projeto-Guia) -
+- [Front-End para Web - TechQuiz](https://github.com/Nathan-GN-Santos/ads-dfew-techquiz) -
 - [Modelagem de Banco de Dados - Clínica Veterinária](https://github.com/Nathan-GN-Santos/Projeto-Banco-de-Dados) -
 
 #### 1° Semestre
