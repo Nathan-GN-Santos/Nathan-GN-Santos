@@ -11,7 +11,7 @@
 - [Front-End para Web - Site Pessoal](https://github.com/Nathan-GN-Santos/Site-Pessoal-Portfolio) - Site de Projeto Semestral 
 - [Front-End para Web - Site Exercício](https://github.com/Nathan-GN-Santos/Projeto-Guia) - Site de prática para código e aprendizado. 
 - [Front-End para Web - TechQuiz](https://github.com/Nathan-GN-Santos/ads-dfew-techquiz) - Site de Projeto Semestral
-- [Modelagem de Banco de Dados - Clínica Veterinária](https://github.com/Nathan-GN-Santos/Projeto-Banco-de-Dados) 
+- [Modelagem de Banco de Dados - Clínica Veterinária](https://github.com/Julia-Rodrigues03/Petshop)
 
 #### 1° Semestre
 - [Engenharia de Prompts - Agente de Vagas](https://github.com/Nathan-GN-Santos/Agente-de-Vagas) - Projeto de Automação e Criação de Agente de IA
