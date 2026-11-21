@@ -15,13 +15,13 @@
 
 #### 1° Semestre
 - [Engenharia de Prompts - Agente de Vagas](https://github.com/Nathan-GN-Santos/Agente-de-Vagas) - Projeto de Automação e Criação de Agente de IA
-- [Programação de Computadores - Meu Caixa](https://github.com/ericlesgabriel200408-cmd/Meu_Caixa) -
-- [Programação de Computadores - Gerenciador de Tarefas](https://github.com/ericlesgabriel200408-cmd/Gerenciador-de-Tarefas) - 
+- [Programação de Computadores - Meu Caixa](https://github.com/ericlesgabriel200408-cmd/Meu_Caixa) 
+- [Programação de Computadores - Gerenciador de Tarefas](https://github.com/ericlesgabriel200408-cmd/Gerenciador-de-Tarefas) 
 
 
 ### 💻 Projetos Pessoais 
    ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-- [Kotlin - Primeira Experiência](https://github.com/Nathan-GN-Santos/Hello-Androi-World) -
+- [Kotlin - Primeira Experiência](https://github.com/Nathan-GN-Santos/Hello-Androi-World) 
 <!--
 - [Kotlin - Primeiro Mini-Projeto](https://github.com/Nathan-GN-Santos/Stufe-1-Nathans-DevCard) -
 - [Kotlin - Projeto](https://github.com/Nathan-GN-Santos/Stufe-2-to-10-Ethan-mein-Personlicher-Assistent) -
