@@ -26,6 +26,13 @@
 
 ## 📊 GitHub Stats
 
+### 📈 Profile Summary
+![Profile Details](https://raw.githubusercontent.com/Nathan-GN-Santos/Nathan-GN-Santos/profile-summary-cards/profile-summary-card-output/github_dark/0-profile-details.svg)
+![Repos per Language](https://raw.githubusercontent.com/Nathan-GN-Santos/Nathan-GN-Santos/profile-summary-cards/profile-summary-card-output/github_dark/1-repos-per-language.svg)
+![Commits per Language](https://raw.githubusercontent.com/Nathan-GN-Santos/Nathan-GN-Santos/profile-summary-cards/profile-summary-card-output/github_dark/2-most-commit-language.svg)
+![Stats](https://raw.githubusercontent.com/Nathan-GN-Santos/Nathan-GN-Santos/profile-summary-cards/profile-summary-card-output/github_dark/3-stats.svg)
+![Productive Time](https://raw.githubusercontent.com/Nathan-GN-Santos/Nathan-GN-Santos/profile-summary-cards/profile-summary-card-output/github_dark/4-productive-time.svg)
+
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Nathan+Santos!;Exploring+Python+%26+Machine+Learning;Building+Games+in+Godot)
 
