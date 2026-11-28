@@ -8,14 +8,10 @@
 
 
 <div align="center">
- <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FFFFFF&center=true&vCenter=true&width=520&lines=Hallo%2C+Ich+heisse+Nathan!;Ich+lerne+Machine+Learning+und+Deutsche" alt="Typing SVG" />
   
-
-
+ <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FFFFFF&center=true&vCenter=true&width=520&lines=Hallo%2C+Ich+heisse+Nathan!;Ich+lerne+Machine+Learning+und+Deutsche" alt="Typing SVG" />
 
 </div>
-
----
 
 ## 🌱 About me?
 
