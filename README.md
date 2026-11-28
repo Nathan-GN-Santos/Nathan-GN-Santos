@@ -1,5 +1,10 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B5E20,50:2E7D32,100:66BB6A&height=110&section=header&text=NATHAN%20G.N.%20SANTOS&fontSize=40&fontColor=FFFFFF&fontAlignY=60&desc=&descSize=16&descAlignY=68&animation=fadeIn" width="100%" alt="Nathan banner" />
+<div align="center">
+  <img src="assets/stars%20with%20thin%20text.gif" alt="Stars with thin text" width="100%" />
+</div>
 
+<!-- 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B5E20,50:2E7D32,100:66BB6A&height=110&section=header&text=NATHAN%20G.N.%20SANTOS&fontSize=40&fontColor=FFFFFF&fontAlignY=60&desc=&descSize=16&descAlignY=68&animation=fadeIn" width="100%" alt="Nathan banner" />
+-->
 
 
 <div align="center">
