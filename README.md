@@ -1,15 +1,14 @@
 <div align="center">
-  <img src="assets/stars(AmaticSC%20Bold).gif" alt="Stars with thin text" width="100%" />
-</div>
+  <img src="assets/stars(AmaticSC%20Bold).gif" alt="Gif of green stars fallin with 'Nathan G.N. Santos' written" width="100%" />
+
 
 <!-- 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B5E20,50:2E7D32,100:66BB6A&height=110&section=header&text=NATHAN%20G.N.%20SANTOS&fontSize=40&fontColor=FFFFFF&fontAlignY=60&desc=&descSize=16&descAlignY=68&animation=fadeIn" width="100%" alt="Nathan banner" />
 -->
 
 
-<div align="center">
   
- <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FFFFFF&center=true&vCenter=true&width=520&lines=Hallo%2C+Ich+heisse+Nathan!;Ich+lerne+Machine+Learning+und+Deutsche" alt="Typing SVG" />
+ <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FFFFFF&center=true&vCenter=true&width=520&lines=Hallo%2C+Ich+heisse+Nathan!;Ich+lerne+Machine+Learning+und+Deutsch." alt="Typing SVG" />
 
 </div>
 
@@ -31,7 +30,7 @@ conceito → lógica e design → criar ──► funciona? ──► sim ✔
 
 Eu desenho, escrevo e gosto de criar narrativas e histórias. Me encanto tanto por sistemas quanto pela criatividade artística, seja em jogos, cinema ou outras formas.
 
-Psicologia e biologia me fascinam, e também me interesso por filosofia, sociologia, sociopolítica. *Pessoas são tão complexas e simples ao mesmo tempo...*
+Áreas científicas como psicologia e biologia me fascinam, e também me interesso por filosofia, sociologia, sociopolítica. *Pessoas são tão complexas e simples ao mesmo tempo...*
 
 **Em resumo:** sou bem curioso. É isso que causa todos esses interesses.
 
@@ -46,7 +45,7 @@ Psicologia e biologia me fascinam, e também me interesso por filosofia, sociolo
 
 ---
 
-## ⚡ Technologies
+## ⚡ Learning these technologies:
 
 ### Linguagens
 
