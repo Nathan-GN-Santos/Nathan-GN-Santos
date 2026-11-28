@@ -1,7 +1,7 @@
 ![Neon stars banner](assets/Neonstars-ezgif.com-optimize.gif)
 
 <div align="center">
-  <img src="assets/Neonstars-ezgif.com-optimize.gif" alt="Neon stars banner" width="100%" height="140" />
+  <img src="assets/Neonstars-ezgif.com-optimize(1).gif" alt="Neon stars banner" width="100%" height="140" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B5E20,50:2E7D32,100:66BB6A&height=110&section=header&text=NATHAN%20G.N.%20SANTOS&fontSize=40&fontColor=FFFFFF&fontAlignY=60&desc=&descSize=16&descAlignY=68&animation=fadeIn" width="100%" alt="Nathan banner" />
