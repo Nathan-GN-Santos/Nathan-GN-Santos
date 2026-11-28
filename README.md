@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/stars%20with%20thin%20text.gif" alt="Stars with thin text" width="100%" />
+  <img src="assets/stars(AmaticSC%20Bold).gif" alt="Stars with thin text" width="100%" />
 </div>
 
 <!-- 
