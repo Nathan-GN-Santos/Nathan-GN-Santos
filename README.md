@@ -66,7 +66,7 @@ Psicologia e biologia me fascinam, e também me interesso por filosofia, sociolo
 
 ---
 
-## 📖 Currently...
+## 📖 In short....
 
 - Análise e Desenvolvimento de Sistemas
 - Python e Machine Learning
