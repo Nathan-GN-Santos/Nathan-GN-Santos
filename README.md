@@ -1,4 +1,4 @@
-![Neon stars banner](assets/Neonstars-ezgif.com-optimize.gif)
+![Neon stars banner](assets/Neonstars-ezgif.com-resize(1).gif)
 
 <div align="center">
   <img src="assets/Neonstars-ezgif.com-resize(1).gif" alt="Neon stars banner" width="100%" height="140" />
