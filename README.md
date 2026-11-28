@@ -1,3 +1,9 @@
+![Neon stars banner](assets/Neonstars-ezgif.com-optimize.gif)
+
+<div align="center">
+  <img src="assets/Neonstars-ezgif.com-optimize.gif" alt="Neon stars banner" width="100%" height="140" />
+</div>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B5E20,50:2E7D32,100:66BB6A&height=110&section=header&text=NATHAN%20G.N.%20SANTOS&fontSize=40&fontColor=FFFFFF&fontAlignY=60&desc=&descSize=16&descAlignY=68&animation=fadeIn" width="100%" alt="Nathan banner" />
 <div align="center">
 
@@ -6,12 +12,6 @@
 </div>
 
 ## Nathan G.N. Santos
-
-Olá! Sou o **Nathan Santos**, desenvolvedor em constante evolução com foco em **Machine Learning** e **design centrado no usuário e em soluções**. Gosto de transformar ideias e problemas reais em projetos práticos, unindo tecnologia, clareza de experiência e experimentação.
-
-* 🎯 **Foco & Objetivos:** Aprofundar em **Machine Learning** e construir **soluções centradas no usuário**.
-* 🎮 **Game Dev & Explorations:** Já mexo com **Godot** e tenho planos de explorar **Rust** em projetos futuros.
-* 🌍 **Idiomas:** Fluente em **português** e **inglês**, atualmente aprendendo **alemão**, com interesse em **espanhol** e outros idiomas no futuro.
 
 ---
 
