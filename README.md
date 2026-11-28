@@ -8,7 +8,14 @@
 - [Kotlin - Projeto](https://github.com/Nathan-GN-Santos/Stufe-2-to-10-Ethan-mein-Personlicher-Assistent) -
 -->
 
+## 📊 GitHub Stats
 
+
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Nathan+Santos!;Exploring+Python+%26+Machine+Learning;Building+Games+in+Godot)
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Nathan-GN-Santos&layout=compact&theme=radical)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Nathan-GN-Santos&theme=radical)
 
 <!--
 **Nathan-GN-Santos/Nathan-GN-Santos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
