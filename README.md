@@ -1,5 +1,19 @@
 
 
+
+## 💻 Tech Stack:
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,html,css&perline=6"/>
+
+</div>
+
+
+
+
+
+
 ### 💻 Projetos Pessoais 
    ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 - [Kotlin - Primeira Experiência](https://github.com/Nathan-GN-Santos/Hello-Androi-World) 
@@ -7,6 +21,8 @@
 - [Kotlin - Primeiro Mini-Projeto](https://github.com/Nathan-GN-Santos/Stufe-1-Nathans-DevCard) -
 - [Kotlin - Projeto](https://github.com/Nathan-GN-Santos/Stufe-2-to-10-Ethan-mein-Personlicher-Assistent) -
 -->
+
+
 
 ## 📊 GitHub Stats
 
@@ -17,17 +33,3 @@
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Nathan-GN-Santos&theme=radical)
 
-<!--
-**Nathan-GN-Santos/Nathan-GN-Santos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
