@@ -17,13 +17,13 @@
 Estudante de Análise e Desenvolvimento de Sistemas, mirando na engenharia de IA/ML.
 
 Gosto de pensar, refletir, ponderar e considerar as coisas x 2
-
+<!--
 ```text
 conceito → lógica e design → criar ──► funciona? ──► sim ✔
    ▲                                       │
    └─────────────── ainda não ─────────────┘
 ```
-
+-->
 ---
 
 ## 🎨 Outside the code
